@@ -27,20 +27,15 @@ MCA graduate (2026) from Maharaja Institute of Technology, Mysore. I build web b
 
 ## 🚀 Featured Projects
 
-### [SkillMap Pro](https://github.com/YOUR_USERNAME/REPO_NAME)
+### [SkillMap ](https://github.com/Shashanksamm25/Skillmap)
 Job market analytics dashboard and my MCA final project. Collects listings from the Arbeitnow, RemoteOK and Adzuna APIs, stores them in PostgreSQL through SQLAlchemy, and shows skill trends with Streamlit and Plotly.
 
-### [FlipADraw](https://github.com/YOUR_USERNAME/REPO_NAME)
-Flutter drawing app with a pixel-level eraser built using `BlendMode.clear`.
-
-### [Stop Motion Studio](https://github.com/YOUR_USERNAME/REPO_NAME)
-Flutter stop-motion animation tool with a film strip loader and film grain background.
 
 ---
 
 ## 📊 GitHub Activity
 
-![Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
+![Streak](https://streak-stats.demolab.com?user=Shashanksamm25&theme=tokyonight&hide_border=true)
 
 ---
 
