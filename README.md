@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi 👋, I'm Shashank MS
 
-<!--
-**Shashanksamm25/Shashanksamm25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Python Full Stack Developer | Django · REST APIs · PostgreSQL**
 
-Here are some ideas to get you started:
+MCA graduate (2026) from Maharaja Institute of Technology, Mysore. I build web backends, data tools and mobile apps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Mysore, Karnataka · Open to roles in Bengaluru, Mysore and remote
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR_LINKEDIN_ID)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+
+---
+
+## 🛠️ Tech Stack
+
+**Backend:** Python, Django, Django REST Framework, SQLAlchemy, PHP
+
+**Database:** PostgreSQL, MySQL
+
+**Mobile and frontend:** Flutter, Dart, React
+
+**Tools:** Git, Streamlit, Plotly
+
+![Skills](https://skillicons.dev/icons?i=python,django,postgres,mysql,php,flutter,dart,react,git)
+
+---
+
+## 🚀 Featured Projects
+
+### [SkillMap Pro](https://github.com/YOUR_USERNAME/REPO_NAME)
+Job market analytics dashboard and my MCA final project. Collects listings from the Arbeitnow, RemoteOK and Adzuna APIs, stores them in PostgreSQL through SQLAlchemy, and shows skill trends with Streamlit and Plotly.
+
+### [FlipADraw](https://github.com/YOUR_USERNAME/REPO_NAME)
+Flutter drawing app with a pixel-level eraser built using `BlendMode.clear`.
+
+### [Stop Motion Studio](https://github.com/YOUR_USERNAME/REPO_NAME)
+Flutter stop-motion animation tool with a film strip loader and film grain background.
+
+---
+
+## 📊 GitHub Activity
+
+![Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
+
+---
+
+⭐ Feel free to explore my repositories and connect with me.
