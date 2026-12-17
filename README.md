@@ -25,14 +25,6 @@ MCA graduate (2026) from Maharaja Institute of Technology, Mysore. I build web b
 
 ---
 
-## 🚀 Featured Projects
-
-### [SkillMap ](https://github.com/Shashanksamm25/Skillmap)
-Job market analytics dashboard and my MCA final project. Collects listings from the Arbeitnow, RemoteOK and Adzuna APIs, stores them in PostgreSQL through SQLAlchemy, and shows skill trends with Streamlit and Plotly.
-
-
----
-
 ## 📊 GitHub Activity
 
 ![Streak](https://streak-stats.demolab.com?user=Shashanksamm25&theme=tokyonight&hide_border=true)
