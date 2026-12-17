@@ -6,7 +6,7 @@ MCA graduate (2026) from Maharaja Institute of Technology, Mysore. I build web b
 
 📍 Mysore, Karnataka · Open to roles in Bengaluru, Mysore and remote
 
-[![LinkedIn]([https://www.linkedin.com/in/](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shashanksamm25)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shashanksamm25)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shashank.mys.ma@gmail.com)
 
 ---
